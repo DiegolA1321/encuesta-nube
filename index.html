@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📋 Encuesta de Satisfacción</h1>
+    <p class="intro">Tu opinión nos ayuda a mejorar nuestros servicios. Por favor, completa tus datos y responde las preguntas:</p>
+
+    <form id="surveyForm">
+      <h2>👤 Datos personales</h2>
+
+      <div class="question">
+        <label>Nombre:</label>
+        <input type="text" name="nombre" placeholder="Ingresa tu nombre" required>
+      </div>
+
+      <div class="question">
+        <label>Apellido:</label>
+        <input type="text" name="apellido" placeholder="Ingresa tu apellido" required>
+      </div>
+
+      <div class="question">
+        <label>Edad:</label>
+        <input type="text" name="edad" placeholder="Ingresa tu edad" required>
+      </div>
+
+      <h2>🧠 Preguntas de la encuesta</h2>
+
+      <div class="question">
+        <label>1️⃣ ¿Con qué frecuencia utilizas servicios en la nube?</label>
+        <select name="frecuencia" required>
+          <option value="">Selecciona una opción</option>
+          <option>Diariamente</option>
+          <option>Semanalmente</option>
+          <option>Mensualmente</option>
+          <option>Raramente</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>2️⃣ ¿Qué servicio cloud usas con más frecuencia?</label>
+        <input type="text" name="servicio" placeholder="Ej: Google Drive, Dropbox..." required>
+      </div>
+
+      <div class="question">
+        <label>3️⃣ ¿Qué tan satisfecho estás con el servicio?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="satisfaccion" value="Muy satisfecho" required> 😊 Muy satisfecho</label>
+          <label><input type="radio" name="satisfaccion" value="Neutral"> 😐 Neutral</label>
+          <label><input type="radio" name="satisfaccion" value="Insatisfecho"> 😞 Insatisfecho</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <label>4️⃣ ¿Qué mejorarías de los servicios en la nube?</label>
+        <textarea name="mejoras" rows="3" placeholder="Escribe tu respuesta aquí..."></textarea>
+      </div>
+
+      <button type="submit" class="btn">Enviar respuestas</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <h2>✅ ¡Gracias por participar!</h2>
+      <p>Resumen de tus respuestas:</p>
+      <ul id="answersList"></ul>
+      <button onclick="location.reload()" class="btn secondary">Volver a responder</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Desarrollado por Diego Alarcon | Proyecto Encuesta-Cloud (SaaS)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
